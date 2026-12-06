@@ -1,0 +1,31 @@
+# ClarICU: Explainable GenAI ICU Early Warning System
+# Requirements & Dependencies (Python 3.10 / 3.11 recommended)
+
+# Core Scientific & Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# Machine Learning & Deep Learning
+xgboost>=2.0.0
+torch>=2.0.0
+
+# Explainability & Visualization
+shap>=0.43.0
+matplotlib>=3.7.0
+
+# Web Frameworks (Dashboard & API)
+streamlit>=1.33.0
+fastapi>=0.109.0
+uvicorn>=0.27.0
+pydantic>=2.0.0
+
+# RAG & Embeddings
+faiss-cpu>=1.7.4
+sentence-transformers>=2.2.2
+
+# GenAI & LLM Integration (Groq / OpenAI)
+python-dotenv>=1.0.0
+openai>=1.20.0
